@@ -257,7 +257,7 @@ gdjs.ArenaCode.GDPlayerBulletObjects1.length = 0;
 }
 }
 {for(var i = 0, len = gdjs.ArenaCode.GDPlayerBulletObjects1.length ;i < len;++i) {
-    gdjs.ArenaCode.GDPlayerBulletObjects1[i].getBehavior("Resizable").setSize(64, 24);
+    gdjs.ArenaCode.GDPlayerBulletObjects1[i].getBehavior("Resizable").setSize(32, 16);
 }
 }
 {for(var i = 0, len = gdjs.ArenaCode.GDPlayerBulletObjects1.length ;i < len;++i) {
@@ -304,7 +304,7 @@ gdjs.ArenaCode.GDEnemyBulletObjects1.length = 0;
 {gdjs.evtTools.runtimeScene.resetTimer(runtimeScene, "EnemyShoot");
 }
 {for(var i = 0, len = gdjs.ArenaCode.GDEnemyBulletObjects1.length ;i < len;++i) {
-    gdjs.ArenaCode.GDEnemyBulletObjects1[i].getBehavior("Resizable").setSize(24, 24);
+    gdjs.ArenaCode.GDEnemyBulletObjects1[i].getBehavior("Resizable").setSize(22, 23);
 }
 }
 {for(var i = 0, len = gdjs.ArenaCode.GDEnemyBulletObjects1.length ;i < len;++i) {
@@ -336,7 +336,7 @@ gdjs.ArenaCode.GDEnemyBulletObjects1.length = 0;
 }
 }
 {for(var i = 0, len = gdjs.ArenaCode.GDEnemyBulletObjects1.length ;i < len;++i) {
-    gdjs.ArenaCode.GDEnemyBulletObjects1[i].getBehavior("Resizable").setSize(16, 16);
+    gdjs.ArenaCode.GDEnemyBulletObjects1[i].getBehavior("Resizable").setSize(22 * 2 / 3, 23 * 2 / 3);
 }
 }
 {for(var i = 0, len = gdjs.ArenaCode.GDEnemyBulletObjects1.length ;i < len;++i) {
